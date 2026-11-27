@@ -1,0 +1,12 @@
+[package]
+name = "timsort_bench"
+version = "0.1.0"
+edition = "2021"
+ 
+[dependencies]
+# Add later for the reference comparison:
+# timsort = "0.1.3"
+ 
+[profile.release]
+opt-level = 3
+ 
